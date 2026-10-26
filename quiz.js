@@ -1,5 +1,7 @@
+import entradaDados from 'readline-sync'
+
 const questoes = [
-    {id: 1, pergunta: 'Qaundo aconteceu o atentado as Torres Gêmeas?', resposta: '2001'},
+    {id: 1, pergunta: 'Quando aconteceu o atentado as Torres Gêmeas?', resposta: '2001'},
     {id: 2, pergunta: 'Em que ano foi detectado o primeiro paciente com coronavírus?', resposta: '2019'},
     {id: 3, pergunta: 'Em que ano Steve Jobs apresentou o primeiro iphone sem teclas', resposta: '2007'},
     {id: 4, pergunta: 'Qual o ano da morte de Stan Lee?', resposta: '2018'},
@@ -10,14 +12,14 @@ const questoes = [
     {id: 9, pergunta: 'Em que ano começou a Primeira Guerra Mundial?', resposta: '1914'},
     {id: 10, pergunta: 'Em que ano terminou a Segunda Guerra Mundial?', resposta: '1945'},
     {id: 11, pergunta: 'O muro de Berlim foi derrubado em qual ano?', resposta: '1989'},
-    {id: 12, pergunta: 'Qual o ano que o Titanic agundo?', resposta: '1912'},
+    {id: 12, pergunta: 'Qual o ano que o Titanic afundou?', resposta: '1912'},
     {id: 13, pergunta: 'Qual o ano de lançamento do primeiro Playstation?', resposta: '1994'},
-    {id: 14, pergunta: 'Em que ano a Declaração unversal dos Direitos Humanos foi assinada?', resposta: '1948'},
-    {id: 15, pergunta: 'Em qie ano a World Wide Web (WWW) foi criada por Tim Berners-Lee?', resposta: '1990'},
+    {id: 14, pergunta: 'Em que ano a Declaração Universal dos Direitos Humanos foi assinada?', resposta: '1948'},
+    {id: 15, pergunta: 'Em que ano a World Wide Web (WWW) foi criada por Tim Berners-Lee?', resposta: '1990'},
     {id: 16, pergunta: 'Em que ano o Euro foi introduzido como moeda única na Europa?', resposta: '1999'},
     {id: 17, pergunta: 'Em que ano foi abolido a escravidão no Brasil?', resposta: '1888'},
     {id: 18, pergunta: 'Qual ano foi instaurado o regime militar no Brasil?', resposta: '1964'},
-    {id: 19, pergunta: 'em que ano o Brasil proclamou a República?', resposta: '1889'},
+    {id: 19, pergunta: 'Em que ano o Brasil proclamou a República?', resposta: '1889'},
     {id: 20, pergunta: 'Em qual ano ocorreu a Revolta da Vacina no Rio de Janeiro', resposta: '1904'},
     {id: 21, pergunta: 'Em que ano o Brasil sediou a copa do mundo pela primeira vez?', resposta: '1950'},
     {id: 22, pergunta: 'Em que ano foi adotado o Acordo de Paris sobre mudanças climáticas?', resposta: '2015'},
@@ -30,3 +32,12 @@ const questoes = [
     {id: 29, pergunta: 'Qual foi o ano do acidente nuclear em Chernobyl?', resposta: '1986'},
     {id: 30, pergunta: 'Em que ano o homem pisou na Lua pela Primeira vez?', resposta: '1969'}
 ]
+
+console.log("----- QUIZ DE FATOS HISTÓRICOS -----")
+
+console.log("\nSeja Bem-vindo jogador (a)!")
+
+let jogador = entradaDados.question("\nDigite o seu nome: ")
+
+
+
