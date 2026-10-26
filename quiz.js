@@ -30,14 +30,6 @@ const questoes = [
     {id: 27, pergunta: 'Em que ano Nelson Mandela foi libertado da prisão?', resposta: '1990'},
     {id: 28, pergunta: 'Em que ano a Alemanha foi reunificada após a Guerra Fria?', resposta: '1990'},
     {id: 29, pergunta: 'Qual foi o ano do acidente nuclear em Chernobyl?', resposta: '1986'},
-    {id: 30, pergunta: 'Em que ano o homem pisou na Lua pela Primeira vez?', resposta: '1969'}
-]
-
-console.log("----- QUIZ DE FATOS HISTÓRICOS -----")
-
-console.log("\nSeja Bem-vindo jogador (a)!")
-
-let jogador = entradaDados.question("\nDigite o seu nome: ")
 
 
 
