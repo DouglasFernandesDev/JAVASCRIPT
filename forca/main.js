@@ -10,19 +10,10 @@ const nome = entradaDados.question("Qual o seu nome? ");
 console.log(`\nOlá ${nome}, vamos começar!`);
 
 const fruta = sortearFruta(listaDeFrutas);
-console.log(fruta.length)
 
-let palavraOculta = criarPalavraOculta(fruta);
+let [palavraOculta, letras] = criarPalavraOculta(fruta);
 
 console.log(palavraOculta);
-
-const palavraAtualizada = atualizarPalavraOculta(
-    palavraOculta,
-    letras,
-    letraDigitada
-);
-
-console.log(atualizarPalavraOculta);
 
 let erros = 0
 
@@ -36,17 +27,8 @@ while (palavraOculta.includes('_')) {
 
             console.log("Você acertou a letra!");
 
-            const palavraAtualizada = palavraOculta.map((elemento, indice) => {
-                console.log(elemento, indice);
+            palavraOculta = atualizarPalavraOculta(palavraOculta, letras, letraDigitada);
 
-                if (letras[indice] === letraDigitada) {
-                    return letras[indice];
-                } else {
-                    return palavraOculta[indice];
-                }
-            });
-
-            palavraOculta = palavraAtualizada;
 
             const palavraExibida = palavraOculta.join('');
             console.log(palavraExibida);

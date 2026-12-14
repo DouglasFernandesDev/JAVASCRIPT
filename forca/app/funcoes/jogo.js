@@ -18,7 +18,7 @@ let palavraOculta = letras.map((elemento, indice) => {
         return '_';
     }
 });
- return palavraOculta;
+ return [palavraOculta, letras];
 };
 
 function atualizarPalavraOculta(palavraOculta, letras, letraDigitada) {
